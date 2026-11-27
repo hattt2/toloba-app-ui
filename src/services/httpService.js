@@ -16,7 +16,7 @@ const axiosAdminInstance = axios.create({
 
 const axiosAirStuffInstance = axios.create({
   baseURL: `${process.env.REACT_APP_AIRTABLE_BASE_URL}/${process.env.REACT_APP_AIRTABLE_STUFF_APP_ID}`,
-  headers: { Authorization: `Bearer ${process.env.REACT_APP_AIRTABLE_KEY}` },
+  headers: { Authorization: `Bearer patwClCddfTgJia1J.cf74973a77978e8fad7c8cca3fcfd4628ba1c7eb1ec9307bf08bca73159fed04` },
 });
 
 axiosInstance.interceptors.request.use(
